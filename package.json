@@ -1,0 +1,78 @@
+{
+	"name": "typo3snippets",
+	"displayName": "TYPO3 Code Snippets",
+	"description": "TYPO3 Code Snippet integration. Just type the letters 't3' to get a list of all available TYPO3 Code Snippets.",
+	"version": "0.1.0",
+	"publisher": "ralffreit",
+	"license": "GNU",
+	"homepage": "http://www.freit.de",
+	"icon": "images/icon.png",
+	"preview": false,
+	"engines": {
+		  "vscode": "^1.80.0"
+	},
+	"galleryBanner": {
+		"color": "#ffffff",
+		"theme": "light"
+	},
+	"categories": [
+		"Snippets"
+	],
+	"bugs": {
+		"url": "http://typo3snippets.freit.de/",
+		"email": "ralf@freit.de"
+	},
+	"keywords": [
+		"typo3",
+		"typoscript",
+		"fluid",
+		"autocomplete"
+	],
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/MrSilaz/typo3snippets.git"
+	},
+	"contributes": {
+		"languages": [
+			{
+				"id": "typoscript",
+				"aliases": [
+					"TypoScript",
+					"typoscript"
+				],
+				"extensions": [
+					".ts",
+					".t3",
+					".fluid"
+				]
+			}
+		],
+		"snippets": [
+			{
+				"language": "html",
+				"path": "./snippets/typoscript.json"
+			},
+			{
+				"language": "typoscript",
+				"path": "./snippets/typoscript.json"
+			},
+			{
+				"language": "typescript",
+				"path": "./snippets/typoscript.json"
+			},
+			{
+				"language": "plaintext",
+				"path": "./snippets/typoscript.json"
+			},
+			{
+				"language": "html",
+				"path": "./snippets/fluid.json"
+			}
+		]
+	},
+	"__metadata": {
+		"id": "20c8d2e7-5c76-4993-8ff5-36b0301cada3",
+		"publisherId": "7ae1d537-9541-46bd-875f-8ff903e7ca00",
+		"publisherDisplayName": "Ralf Freit"
+	}
+}
